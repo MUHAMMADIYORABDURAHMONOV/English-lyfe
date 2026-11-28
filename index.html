@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENGLISH FILE — Learn English. Change Your Future!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" data-nav="home">
+        <span class="logo-icon">EF</span>
+        <div class="logo-text">
+          <span class="logo-title">ENGLISH <strong>FILE</strong></span>
+          <span class="logo-sub" data-i18n="logoSub">Smart Language Academy</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-i18n="navHome">Home</a>
+        <a href="#grammar" class="nav-link" data-i18n="navGrammar">Grammar</a>
+        <a href="#vocabulary" class="nav-link" data-i18n="navVocabulary">Vocabulary</a>
+        <a href="#speaking" class="nav-link" data-i18n="navSpeaking">Speaking</a>
+        <a href="#listening" class="nav-link" data-i18n="navListening">Listening</a>
+        <a href="#reading" class="nav-link" data-i18n="navReading">Reading</a>
+        <a href="#writing" class="nav-link" data-i18n="navWriting">Writing</a>
+        <a href="#ielts" class="nav-link" data-i18n="navIelts">IELTS</a>
+        <a href="#cefr" class="nav-link" data-i18n="navCefr">CEFR</a>
+        <a href="#tests" class="nav-link" data-i18n="navTests">Tests</a>
+      </nav>
+
+      <div class="nav-actions">
+        <select id="langSelect" class="lang-select" aria-label="Language Select">
+          <option value="uz">🇺🇿 O‘zbek</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="ru">🇷🇺 Русский</option>
+        </select>
+
+        <button id="themeToggle" class="icon-btn" title="Dark / Light Mode" aria-label="Toggle Theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <button id="authNavBtn" class="btn btn-primary btn-sm" data-i18n="navLogin">Login / Register</button>
+        <button id="dashboardNavBtn" class="btn btn-secondary btn-sm hidden" data-i18n="navDashboard">Dashboard</button>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge-pill" data-i18n="heroBadge">🚀 A1 dan C2 gacha mukammal tizim</span>
+          <h1 class="hero-title">
+            <span class="highlight-text">LEARN ENGLISH.</span><br />
+            <span data-i18n="heroTitleSub">CHANGE YOUR FUTURE!</span>
+          </h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            ENGLISH FILE bilan ingliz tilini oson, qiziqarli va samarali o‘rganing.
+          </p>
+          <div class="hero-buttons">
+            <a href="#levels" class="btn btn-primary btn-lg" data-i18n="btnStartLearning">Start Learning</a>
+            <a href="#tests" class="btn btn-accent btn-lg" data-i18n="btnTakeTest">Take a Test</a>
+            <a href="#grammar" class="btn btn-outline btn-lg" data-i18n="btnExploreLessons">Explore Lessons</a>
+          </div>
+          <div class="hero-stats-mini">
+            <div class="mini-stat">
+              <strong>30+</strong>
+              <span data-i18n="statGrammar">Grammar Topics</span>
+            </div>
+            <div class="mini-stat">
+              <strong>500+</strong>
+              <span data-i18n="statWords">Vocabulary Words</span>
+            </div>
+            <div class="mini-stat">
+              <strong>7</strong>
+              <span data-i18n="statLevels">CEFR Levels</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-stack">
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+              alt="Students learning English together"
+              class="hero-img"
+            />
+            <div class="floating-card fc-1">
+              <span class="fc-icon">🎯</span>
+              <div>
+                <strong data-i18n="fcGoalTitle">Daily Goal</strong>
+                <p id="heroDailyGoalText">0 / 20 words</p>
+              </div>
+            </div>
+            <div class="floating-card fc-2">
+              <span class="fc-icon">🏆</span>
+              <div>
+                <strong data-i18n="fcLevelTitle">Your Level</strong>
+                <p id="heroUserLevelText">Beginner A1</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING LEVELS -->
+    <section id="levels" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="levelsTag">BOSQICHLAR</span>
+          <h2 class="section-title" data-i18n="levelsTitle">Learning Levels (A1 — C2)</h2>
+          <p class="section-subtitle" data-i18n="levelsSub">O‘z darajangizni tanlang va tizimli ravishda bilim olishni boshlang.</p>
+        </div>
+        <div class="levels-grid" id="levelsGrid"></div>
+      </div>
+    </section>
+
+    <!-- GRAMMAR SECTION -->
+    <section id="grammar" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="grammarTag">GRAMMATIKA</span>
+          <h2 class="section-title" data-i18n="grammarTitle">30 Essential English Grammar Topics</h2>
+          <p class="section-subtitle" data-i18n="grammarSub">Qoidalar, 3 tildagi tushuntirishlar, misollar va interaktiv mashqlar.</p>
+        </div>
+
+        <div class="filter-bar">
+          <input type="text" id="grammarSearch" class="form-input" placeholder="Mavzu qidirish (masalan: Present Simple)..." />
+          <select id="grammarLevelFilter" class="form-select">
+            <option value="all" data-i18n="filterAllLevels">Barcha darajalar</option>
+            <option value="A1">Beginner A1</option>
+            <option value="A2">Elementary A2</option>
+            <option value="B1">Intermediate B1</option>
+            <option value="B2">Upper-Intermediate B2</option>
+            <option value="C1">Advanced C1</option>
+          </select>
+          <button id="clearGrammarFilter" class="btn btn-outline btn-sm" data-i18n="btnClear">Tozalash</button>
+        </div>
+
+        <div class="grammar-layout">
+          <aside class="grammar-sidebar" id="grammarTopicList"></aside>
+          <div class="grammar-workspace card" id="grammarDetailArea"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOCABULARY SECTION -->
+    <section id="vocabulary" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="vocabTag">LUG‘AT BOYLIGI</span>
+          <h2 class="section-title" data-i18n="vocabTitle">500+ Smart Vocabulary Builder</h2>
+          <p class="section-subtitle" data-i18n="vocabSub">Audio talaffuz, 3 tildagi tarjima, misol gaplar va sevimli so‘zlar ro‘yxati.</p>
+        </div>
+
+        <div class="filter-bar vocab-controls">
+          <input type="text" id="vocabSearch" class="form-input" placeholder="So‘z yoki tarjima qidirish..." />
+          <select id="vocabCategoryFilter" class="form-select"></select>
+          <button id="vocabFavToggle" class="btn btn-outline btn-sm">⭐ <span data-i18n="btnFavorites">Favorites</span> (<span id="favCountBadge">0</span>)</button>
+          <button id="clearVocabFilter" class="btn btn-secondary btn-sm" data-i18n="btnClear">Tozalash</button>
+        </div>
+
+        <div class="vocab-meta-bar">
+          <span id="vocabShowingInfo">Showing 1-24 of 510 words</span>
+          <div class="pagination-btns">
+            <button id="vocabPrevPage" class="btn btn-outline btn-sm">← Prev</button>
+            <span id="vocabPageIndicator">1 / 22</span>
+            <button id="vocabNextPage" class="btn btn-outline btn-sm">Next →</button>
+          </div>
+        </div>
+
+        <div class="vocab-grid" id="vocabGrid"></div>
+      </div>
+    </section>
+
+    <!-- SPEAKING SECTION -->
+    <section id="speaking" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="speakingTag">NUTQ AMALIYOTI</span>
+          <h2 class="section-title" data-i18n="speakingTitle">Interactive Speaking Studio</h2>
+          <p class="section-subtitle" data-i18n="speakingSub">Savollar, namunaviy javoblar, dialoglar va mikrofon orqali talaffuzni tekshirish.</p>
+        </div>
+
+        <div class="tabs-bar" id="speakingTopicTabs"></div>
+
+        <div class="speaking-grid">
+          <div class="card" id="speakingContentCard"></div>
+          <div class="card recorder-card">
+            <h3 data-i18n="voiceStudioTitle">🎙️ Voice Recorder & Speech Recognition</h3>
+            <p class="muted-text" data-i18n="voiceStudioSub">Mikrofonni yoqing va inglizcha gapiring. Brauzer nutqingizni matnga aylantiradi.</p>
+            <div class="recorder-controls">
+              <button id="startRecordBtn" class="btn btn-primary">● <span data-i18n="btnStartRec">Ovoz yozishni boshlash</span></button>
+              <button id="stopRecordBtn" class="btn btn-danger" disabled>■ <span data-i18n="btnStopRec">To‘xtatish</span></button>
+            </div>
+            <div id="recordingStatus" class="status-pill">Ready</div>
+            <audio id="recordedAudioPlayer" controls class="w-full hidden"></audio>
+            <div class="speech-output-box">
+              <label data-i18n="recognizedTextLabel">Aniqlangan matn (Speech-to-Text):</label>
+              <p id="speechTranscriptText">...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LISTENING SECTION -->
+    <section id="listening" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="listeningTag">TINGLAB TUSHUNISH</span>
+          <h2 class="section-title" data-i18n="listeningTitle">Listening Lab & Audio Comprehension</h2>
+          <p class="section-subtitle" data-i18n="listeningSub">Demo audio darslarni tinglang, matnni kuzating va savollarga javob bering.</p>
+        </div>
+
+        <div class="tabs-bar" id="listeningTabs"></div>
+        <div class="card listening-workspace" id="listeningWorkspace"></div>
+      </div>
+    </section>
+
+    <!-- READING SECTION -->
+    <section id="reading" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="readingTag">O‘QISH VA TAHLIL</span>
+          <h2 class="section-title" data-i18n="readingTitle">Reading Library & Comprehension</h2>
+          <p class="section-subtitle" data-i18n="readingSub">Qiziqarli hikoyalar, yangiliklar, IELTS matnlari va yangi so‘zlar lug‘ati.</p>
+        </div>
+
+        <div class="tabs-bar" id="readingTabs"></div>
+        <div class="reading-layout" id="readingWorkspace"></div>
+      </div>
+    </section>
+
+    <!-- WRITING SECTION -->
+    <section id="writing" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="writingTag">YOZISH MAHORATI</span>
+          <h2 class="section-title" data-i18n="writingTitle">Writing Workshop & Essay Trainer</h2>
+          <p class="section-subtitle" data-i18n="writingSub">Namunalar asosida insho, xat va IELTS Task 1/2 javoblarini yozing.</p>
+        </div>
+
+        <div class="tabs-bar" id="writingTabs"></div>
+
+        <div class="writing-grid">
+          <div class="card" id="writingPromptCard"></div>
+          <div class="card">
+            <div class="writing-editor-header">
+              <h3 data-i18n="yourDraftTitle">Sizning matningiz</h3>
+              <div class="word-counters">
+                <span><strong id="wordCountDisplay">0</strong> <span data-i18n="wordsLabel">so‘z</span></span>
+                <span><strong id="charCountDisplay">0</strong> <span data-i18n="charsLabel">belgi</span></span>
+              </div>
+            </div>
+            <textarea id="writingTextarea" class="writing-textarea" rows="11" placeholder="Write your English text here..."></textarea>
+            <div class="writing-actions">
+              <button id="checkWritingBtn" class="btn btn-primary" data-i18n="btnEvaluateWriting">Matnni tekshirish</button>
+              <button id="saveWritingBtn" class="btn btn-secondary" data-i18n="btnSaveDraft">Saqlash</button>
+              <button id="clearWritingBtn" class="btn btn-outline" data-i18n="btnClear">Tozalash</button>
+            </div>
+            <div id="writingFeedbackBox" class="feedback-box hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IELTS SECTION -->
+    <section id="ielts" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">IELTS ACADEMY</span>
+          <h2 class="section-title" data-i18n="ieltsTitle">IELTS Preparation Hub (Band 5.5 — 8.5+)</h2>
+          <p class="section-subtitle" data-i18n="ieltsSub">Barcha 4 bo‘lim bo‘yicha maxsus strategiyalar va demo baholash mashqlari.</p>
+        </div>
+
+        <div class="ielts-grid" id="ieltsGrid"></div>
+        <div class="card mt-24" id="ieltsInteractiveBox"></div>
+      </div>
+    </section>
+
+    <!-- CEFR SECTION -->
+    <section id="cefr" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CEFR FRAMEWORK</span>
+          <h2 class="section-title" data-i18n="cefrTitle">CEFR Standartlari va Daraja Mashqlari (A1 — C2)</h2>
+          <p class="section-subtitle" data-i18n="cefrSub">Har bir daraja uchun mos grammatika, lug‘at va tezkor nazorat testi.</p>
+        </div>
+
+        <div class="tabs-bar" id="cefrTabs"></div>
+        <div class="card" id="cefrDetailCard"></div>
+      </div>
+    </section>
+
+    <!-- TEST CENTER -->
+    <section id="tests" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="testTag">IMTIHON MARKAZI</span>
+          <h2 class="section-title" data-i18n="testTitle">Interactive Test Center (20 Questions per Test)</h2>
+          <p class="section-subtitle" data-i18n="testSub">Vaqt hisoblagichi, batafsil tahlil va darajani aniqlash imtihonlari.</p>
+        </div>
+
+        <div class="test-categories-grid" id="testCategoryCards"></div>
+
+        <!-- ACTIVE TEST RUNNER -->
+        <div class="card test-runner hidden" id="testRunnerBox">
+          <div class="test-runner-header">
+            <div>
+              <h3 id="activeTestTitle">Grammar Test</h3>
+              <span id="testQuestionCounter">Question 1 of 20</span>
+            </div>
+            <div class="test-timer" id="testTimerDisplay">⏱️ 15:00</div>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="testProgressFill" style="width: 5%"></div>
+          </div>
+
+          <div class="question-box">
+            <h4 id="testQuestionText">Question text</h4>
+            <div class="options-list" id="testOptionsList"></div>
+          </div>
+
+          <div class="test-runner-footer">
+            <button id="testPrevBtn" class="btn btn-outline" data-i18n="btnPrev">← Previous</button>
+            <button id="testNextBtn" class="btn btn-primary" data-i18n="btnNext">Next →</button>
+            <button id="testFinishBtn" class="btn btn-accent" data-i18n="btnFinishTest">Finish Test</button>
+          </div>
+        </div>
+
+        <!-- TEST RESULT -->
+        <div class="card test-result-box hidden" id="testResultBox"></div>
+      </div>
+    </section>
+
+    <!-- STUDENT DASHBOARD -->
+    <section id="dashboard" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="dashTag">SHAXSIY KABINET</span>
+          <h2 class="section-title" data-i18n="dashTitle">Student Dashboard & Progress</h2>
+          <p class="section-subtitle" data-i18n="dashSub">O‘zlashtirish ko‘rsatkichlari, test natijalari va demo sertifikatlar.</p>
+        </div>
+
+        <div class="dashboard-grid">
+          <!-- Profile Card -->
+          <div class="card profile-card">
+            <div class="profile-avatar" id="dashAvatar">ST</div>
+            <h3 id="dashUserName">Guest Student</h3>
+            <p id="dashUserEmail" class="muted-text">student@englishfile.uz</p>
+            <span class="badge-pill" id="dashUserLevelBadge">Beginner A1</span>
+
+            <div class="goal-setter">
+              <label for="dailyGoalInput" data-i18n="dailyGoalLabel">Kunlik maqsad (so‘zlar):</label>
+              <div class="goal-input-row">
+                <input type="number" id="dailyGoalInput" min="5" max="100" value="20" class="form-input" />
+                <button id="saveGoalBtn" class="btn btn-primary btn-sm" data-i18n="btnSave">Saqlash</button>
+              </div>
+            </div>
+
+            <div class="profile-actions">
+              <button id="generateCertBtn" class="btn btn-accent w-full" data-i18n="btnGetCert">🎓 Demo Sertifikat olish</button>
+              <button id="logoutBtn" class="btn btn-outline w-full hidden" data-i18n="btnLogout">Logout</button>
+            </div>
+          </div>
+
+          <!-- Stats & History -->
+          <div class="dashboard-main">
+            <div class="dash-kpi-grid">
+              <div class="card kpi-card">
+                <span class="kpi-icon">📚</span>
+                <strong id="kpiLearnedWords">0</strong>
+                <span data-i18n="kpiWords">O‘rganilgan so‘zlar</span>
+              </div>
+              <div class="card kpi-card">
+                <span class="kpi-icon">✅</span>
+                <strong id="kpiCompletedLessons">0</strong>
+                <span data-i18n="kpiLessons">Tugatilgan darslar</span>
+              </div>
+              <div class="card kpi-card">
+                <span class="kpi-icon">📝</span>
+                <strong id="kpiTestsTaken">0</strong>
+                <span data-i18n="kpiTests">Ishlangan testlar</span>
+              </div>
+              <div class="card kpi-card">
+                <span class="kpi-icon">📈</span>
+                <strong id="kpiOverallProgress">0%</strong>
+                <span data-i18n="kpiProgress">Umumiy progress</span>
+              </div>
+            </div>
+
+            <div class="card mt-24">
+              <h3 data-i18n="recentTestsTitle">So‘nggi test natijalari</h3>
+              <div id="dashTestHistory" class="history-list"></div>
+            </div>
+
+            <div class="card mt-24">
+              <h3 data-i18n="favWordsDashTitle">Sevimli so‘zlar (Favorite Words)</h3>
+              <div id="dashFavWordsList" class="fav-chips"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <span class="section-tag" data-i18n="aboutTag">BIZ HAQIMIZDA</span>
+            <h2 class="section-title" data-i18n="aboutTitle">Why Choose ENGLISH FILE?</h2>
+            <p class="about-text" data-i18n="aboutDesc">
+              ENGLISH FILE — bu zamonaviy metodika va interaktiv texnologiyalarni birlashtirgan raqamli ta'lim ekotizimi. Bizning maqsadimiz har bir o‘quvchiga noldan xalqaro C2 darajasigacha mustaqil va samarali o‘sish imkonini berishdir.
+            </p>
+            <ul class="about-features">
+              <li data-i18n="aboutFeat1">✔️ 30 ta mukammal grammatika moduli va tezkor mashqlar</li>
+              <li data-i18n="aboutFeat2">✔️ 500+ talaffuzli lug‘at va aqlli takrorlash tizimi</li>
+              <li data-i18n="aboutFeat3">✔️ IELTS va CEFR standartlariga mos test markazi</li>
+              <li data-i18n="aboutFeat4">✔️ 3 tilda (O‘zbek, English, Русский) to‘liq qo‘llab-quvvatlash</li>
+            </ul>
+            <div class="demo-stats-banner">
+              <div><strong>15,000+</strong><span>Active Learners (Demo)</span></div>
+              <div><strong>94%</strong><span>Satisfaction Rate (Demo)</span></div>
+              <div><strong>7.5+</strong><span>Avg. IELTS Goal (Demo)</span></div>
+            </div>
+          </div>
+          <div class="about-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=850&q=80"
+              alt="Happy students studying English"
+              class="about-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="section bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title" data-i18n="faqTitle">Ko‘p beriladigan savollar</h2>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="card">
+            <span class="section-tag" data-i18n="contactTag">BOG‘LANISH</span>
+            <h2 class="section-title" data-i18n="contactTitle">Contact Us</h2>
+            <p class="muted-text" data-i18n="contactSub">Savollaringiz yoki takliflaringiz bormi? Bizga xabar yozing!</p>
+            <div class="contact-info-list">
+              <p>📍 <strong>Manzil:</strong> Toshkent shahri, Amir Temur shoh ko‘chasi, 108</p>
+              <p>📞 <strong>Telefon:</strong> +998 (90) 123-45-67</p>
+              <p>✉️ <strong>Email:</strong> info@englishfile.uz</p>
+              <div class="social-links">
+                <a href="https://t.me" target="_blank" rel="noopener" class="btn btn-outline btn-sm">✈️ Telegram</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="btn btn-outline btn-sm">📸 Instagram</a>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="card" novalidate>
+            <div class="form-group">
+              <label data-i18n="labelName">Ismingiz</label>
+              <input type="text" id="contactName" class="form-input" required placeholder="Ali Valiyev" />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="contactEmail" class="form-input" required placeholder="ali@example.com" />
+            </div>
+            <div class="form-group">
+              <label data-i18n="labelPhone">Telefon</label>
+              <input type="tel" id="contactPhone" class="form-input" required placeholder="+998 90 123 45 67" />
+            </div>
+            <div class="form-group">
+              <label data-i18n="labelMessage">Xabar</label>
+              <textarea id="contactMessage" class="form-input" rows="4" required placeholder="Xabaringizni yozing..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-full" data-i18n="btnSend">Send Message</button>
+            <div id="contactFormAlert" class="feedback-box hidden"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-icon">EF</span>
+          <span class="logo-title">ENGLISH <strong>FILE</strong></span>
+        </div>
+        <p class="footer-desc" data-i18n="footerDesc">
+          Ingliz tilini noldan C2 darajasigacha o‘rgatuvchi zamonaviy, interaktiv va ko‘p tilli onlayn akademiya.
+        </p>
+      </div>
+      <div>
+        <h4 data-i18n="footerQuickLinks">Tezkor havolalar</h4>
+        <ul class="footer-links">
+          <li><a href="#grammar">Grammar (30)</a></li>
+          <li><a href="#vocabulary">Vocabulary (500+)</a></li>
+          <li><a href="#speaking">Speaking Studio</a></li>
+          <li><a href="#listening">Listening Lab</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footerExams">Imtihonlar</h4>
+        <ul class="footer-links">
+          <li><a href="#ielts">IELTS Preparation</a></li>
+          <li><a href="#cefr">CEFR A1–C2</a></li>
+          <li><a href="#tests">Test Center</a></li>
+          <li><a href="#dashboard">Student Dashboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footerSupport">Yordam</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 ENGLISH FILE Platform. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- AUTH MODAL (LOGIN / REGISTER / FORGOT PASSWORD) -->
+  <div class="modal-backdrop hidden" id="authModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeAuthModal">&times;</button>
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-tab="login" data-i18n="tabLogin">Login</button>
+        <button class="auth-tab" data-auth-tab="register" data-i18n="tabRegister">Register</button>
+      </div>
+
+      <p class="security-note" data-i18n="securityNote">
+        🔒 Xavfsizlik eslatmasi: Parollar localStorage'da saqlanmaydi. Haqiqiy loyihada server autentifikatsiyasi qo‘llaniladi.
+      </p>
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm" class="auth-form" novalidate>
+        <div class="form-group">
+          <label data-i18n="loginIdentifierLabel">Email yoki Telefon</label>
+          <input type="text" id="loginIdentifier" class="form-input" required placeholder="student@englishfile.uz" />
+        </div>
+        <div class="form-group">
+          <label data-i18n="passwordLabel">Parol</label>
+          <div class="password-wrap">
+            <input type="password" id="loginPassword" class="form-input" required placeholder="••••••••" />
+            <button type="button" class="toggle-pass-btn" data-target="loginPassword">👁️</button>
+          </div>
+        </div>
+        <div class="auth-extra-row">
+          <button type="button" id="forgotPassBtn" class="link-btn" data-i18n="forgotPass">Forgot Password?</button>
+        </div>
+        <div id="loginErrorBox" class="error-text hidden"></div>
+        <button type="submit" class="btn btn-primary w-full" data-i18n="btnLoginSubmit">Login</button>
+      </form>
+
+      <!-- REGISTER FORM -->
+      <form id="registerForm" class="auth-form hidden" novalidate>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label data-i18n="firstNameLabel">Ism</label>
+            <input type="text" id="regFirstName" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="lastNameLabel">Familiya</label>
+            <input type="text" id="regLastName" class="form-input" required />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="regEmail" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <label data-i18n="labelPhone">Telefon</label>
+            <input type="tel" id="regPhone" class="form-input" required placeholder="+998901234567" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label data-i18n="dobLabel">Tug‘ilgan sana</label>
+          <input type="date" id="regDob" class="form-input" required />
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label data-i18n="passwordLabel">Parol (kamida 6 belgi)</label>
+            <div class="password-wrap">
+              <input type="password" id="regPassword" class="form-input" required />
+              <button type="button" class="toggle-pass-btn" data-target="regPassword">👁️</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="confirmPassLabel">Parolni tasdiqlash</label>
+            <div class="password-wrap">
+              <input type="password" id="regConfirmPassword" class="form-input" required />
+              <button type="button" class="toggle-pass-btn" data-target="regConfirmPassword">👁️</button>
+            </div>
+          </div>
+        </div>
+        <div id="registerErrorBox" class="error-text hidden"></div>
+        <button type="submit" class="btn btn-primary w-full" data-i18n="btnRegisterSubmit">Create Account</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CERTIFICATE MODAL -->
+  <div class="modal-backdrop hidden" id="certModal">
+    <div class="modal-box cert-modal-box">
+      <button class="modal-close" id="closeCertModal">&times;</button>
+      <div class="certificate-paper" id="certificatePaper">
+        <div class="cert-border">
+          <div class="cert-header">
+            <span class="logo-icon">EF</span>
+            <h2>ENGLISH FILE ACADEMY</h2>
+          </div>
+          <p class="cert-tag">DEMO CERTIFICATE OF ACHIEVEMENT</p>
+          <p class="cert-presented">This is to certify that</p>
+          <h1 class="cert-student-name" id="certStudentName">Student Name</h1>
+          <p class="cert-body">has successfully completed the interactive English course module:</p>
+          <h3 class="cert-course-name" id="certCourseName">General English & Grammar Mastery</h3>
+          <div class="cert-meta-row">
+            <div><span>Level:</span> <strong id="certLevel">B1 Intermediate</strong></div>
+            <div><span>Date:</span> <strong id="certDate">24.11.2026</strong></div>
+            <div><span>Certificate ID:</span> <strong id="certId">EF-2026-8841</strong></div>
+          </div>
+          <p class="cert-disclaimer">* Ushbu hujjat ENGLISH FILE o‘quv platformasining demo sertifikatidir.</p>
+        </div>
+      </div>
+      <div class="cert-modal-actions">
+        <button id="printCertBtn" class="btn btn-primary">🖨️ Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
